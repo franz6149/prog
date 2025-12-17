@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calabria | Bio&CO</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,700;1,300&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Immagine Tropea / Aspromonte */
+        .hero-calabria {
+            background-image: url('https://calabriastraordinaria.it/api/image-loader?url=%2Fstorage%2Fimages%2F7922%2FVV-Tropea-panorama-mare-3%255BTour-Calabria%255D.jpg&w=1200&q=75');
+            height: 60vh;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            position: relative;
+        }
+
+        .food-list { list-style: none; max-width: 800px; margin: 0 auto; }
+        .food-item {
+            background: white; padding: 20px; margin-bottom: 20px;
+            border-left: 5px solid #2E5936; 
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05); border-radius: 4px;
+            display: flex; justify-content: space-between; align-items: center;
+        }
+        .food-info h3 { margin-bottom: 5px; font-size: 1.2rem; }
+        .food-info p { color: #666; font-size: 0.95rem; }
+        .food-icon { font-size: 2rem; margin-left: 20px; }
+        .back-nav { padding: 40px 0; text-align: center; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">BIO&CO</a>
+            <nav class="nav-links">
+                <a href="index.html#progetto">Il Progetto</a>
+                <a href="index.html#rete">La Rete</a>
+                <a href="index.html#valori">Valori</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero-calabria">
+        <div class="overlay"></div>
+        <div class="container hero-content">
+            <h1>Calabria</h1>
+            <p>Aspra e bellissima. Dove il piccante incontra la dolcezza.</p>
+        </div>
+    </section>
+
+    <section class="mission">
+        <div class="container">
+            <div class="section-header">
+                <h2>I Tesori della Magna Grecia</h2>
+                <p>Una terra di contrasti: mare turchese e montagne innevate.</p>
+            </div>
+            
+            <div class="mission-grid">
+                <div class="card">
+                    <div class="icon">🍊</div>
+                    <h3>L'Oro Verde: Il Bergamotto</h3>
+                    <p>Il 90% del bergamotto mondiale cresce solo nella striscia costiera di Reggio Calabria. Il suo olio essenziale è la base dei migliori profumi.</p>
+                </div>
+                <div class="card">
+                    <div class="icon">🌶️</div>
+                    <h3>Sua Maestà il Peperoncino</h3>
+                    <p>Non è solo un condimento, è una cultura. Ogni anno a Diamante si tiene un festival dedicato interamente al piccante.</p>
+                </div>
+                <div class="card">
+                    <div class="icon">🌲</div>
+                    <h3>I Pini Loricati</h3>
+                    <p>Sul Pollino vivono alberi antichi che sembrano sculture, resistendo ai venti e al gelo da secoli. Simbolo di resilienza.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="network-section" style="background-color: #f9f9f9;">
+        <div class="container">
+            <div class="section-header">
+                <h2>Gusto Esplosivo</h2>
+                <p>Sapori decisi che non lasciano indifferenti.</p>
+            </div>
+
+            <ul class="food-list">
+                <li class="food-item">
+                    <div class="food-info">
+                        <h3>'Nduja di Spilinga</h3>
+                        <p>Il salume spalmabile più famoso al mondo. Grasso di maiale e tantissimo peperoncino calabrese. Piccantezza estrema.</p>
+                    </div>
+                    <div class="food-icon">🌶️</div>
+                </li>
+
+                <li class="food-item">
+                    <div class="food-info">
+                        <h3>Cipolla Rossa di Tropea IGP</h3>
+                        <p>Così dolce che si può mangiare cruda come una mela. Cresce sulla sabbia guardando il mare.</p>
+                    </div>
+                    <div class="food-icon">🧅</div>
+                </li>
+
+                <li class="food-item">
+                    <div class="food-info">
+                        <h3>Fileja alla Silana</h3>
+                        <p>Pasta fresca attorcigliata a mano usando un ferretto o uno stelo di ginestra. Raccoglie sughi ricchi di carne.</p>
+                    </div>
+                    <div class="food-icon">🍝</div>
+                </li>
+
+                <li class="food-item">
+                    <div class="food-info">
+                        <h3>Tartufo di Pizzo</h3>
+                        <p>Non è un fungo, ma un gelato! Una sfera di gelato alla nocciola con un cuore di cioccolato fuso, spolverata di cacao.</p>
+                    </div>
+                    <div class="food-icon">🍨</div>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <div class="back-nav">
+        <a href="index.html#rete" class="btn btn-primary">⬅ Torna alla Mappa</a>
+    </div>
+
+    <footer>
+        <div class="container" style="text-align: center; padding: 30px;">
+            <div class="copyright">&copy; 2025 Bio&CO Calabria.</div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Umbria | Bio&CO</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,700;1,300&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Immagine Assisi / Valli Verdi */
+        .hero-umbria {
+            background-image: url('https://res.cloudinary.com/htt8g4cd/image/upload/w_1920,h_1280,c_lfill,ar_3:2,g_center,f_auto,q_auto/wp/09_23_italys_green_heart_hero_gettyimages-973916876_1920x1280');
+            height: 60vh;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            position: relative;
+        }
+
+        .food-list { list-style: none; max-width: 800px; margin: 0 auto; }
+        .food-item {
+            background: white; padding: 20px; margin-bottom: 20px;
+            border-left: 5px solid #2E5936; 
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05); border-radius: 4px;
+            display: flex; justify-content: space-between; align-items: center;
+        }
+        .food-info h3 { margin-bottom: 5px; font-size: 1.2rem; }
+        .food-info p { color: #666; font-size: 0.95rem; }
+        .food-icon { font-size: 2rem; margin-left: 20px; }
+        .back-nav { padding: 40px 0; text-align: center; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">BIO&CO</a>
+            <nav class="nav-links">
+                <a href="index.html#progetto">Il Progetto</a>
+                <a href="index.html#rete">La Rete</a>
+                <a href="index.html#valori">Valori</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero-umbria">
+        <div class="overlay"></div>
+        <div class="container hero-content">
+            <h1>Umbria</h1>
+            <p>Il Cuore Verde d'Italia: spiritualità, boschi e sapori forti.</p>
+        </div>
+    </section>
+
+    <section class="mission">
+        <div class="container">
+            <div class="section-header">
+                <h2>Terra di Santi e Macellai</h2>
+                <p>L'unica regione del Centro senza mare ha conservato intatta la sua anima.</p>
+            </div>
+            
+            <div class="mission-grid">
+                <div class="card">
+                    <div class="icon">🌸</div>
+                    <h3>La Fioritura</h3>
+                    <p>Tra maggio e giugno, l'altopiano di Castelluccio di Norcia si trasforma in un mosaico di colori incredibili grazie ai fiori delle lenticchie.</p>
+                </div>
+                <div class="card">
+                    <div class="icon">🎷</div>
+                    <h3>Jazz nei Borghi</h3>
+                    <p>Umbria Jazz è uno dei festival musicali più importanti al mondo, che riempie le strade medievali di note e vita.</p>
+                </div>
+                <div class="card">
+                    <div class="icon">🔪</div>
+                    <h3>L'Arte della Norcineria</h3>
+                    <p>I macellai di Norcia erano così abili nel lavorare il maiale che il termine "norcino" è diventato sinonimo di maestro salumiere.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="network-section" style="background-color: #f9f9f9;">
+        <div class="container">
+            <div class="section-header">
+                <h2>Il Bosco nel Piatto</h2>
+                <p>Tartufi, cinghiale e legumi antichi.</p>
+            </div>
+
+            <ul class="food-list">
+                <li class="food-item">
+                    <div class="food-info">
+                        <h3>Tartufo Nero di Norcia</h3>
+                        <p>Il "Diamante Nero". Meno costoso del bianco piemontese ma incredibilmente profumato, perfetto su pasta e uova.</p>
+                    </div>
+                    <div class="food-icon">🍄</div>
+                </li>
+
+                <li class="food-item">
+                    <div class="food-info">
+                        <h3>Torta al Testo</h3>
+                        <p>Una focaccia non lievitata cotta su una pietra rovente (il testo). Si farcisce con salsiccia ed erbe di campo.</p>
+                    </div>
+                    <div class="food-icon">🥙</div>
+                </li>
+
+                <li class="food-item">
+                    <div class="food-info">
+                        <h3>Lenticchie di Castelluccio IGP</h3>
+                        <p>Piccolissime, dalla buccia tenera che non ha bisogno di ammollo. Crescono a 1400 metri di altezza senza pesticidi.</p>
+                    </div>
+                    <div class="food-icon">🥣</div>
+                </li>
+
+                <li class="food-item">
+                    <div class="food-info">
+                        <h3>Strangozzi alla Spoletina</h3>
+                        <p>Spaghettoni grossolani fatti a mano senza uova (solo acqua e farina), conditi con un sugo di pomodoro piccante.</p>
+                    </div>
+                    <div class="food-icon">🍝</div>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <div class="back-nav">
+        <a href="index.html#rete" class="btn btn-primary">⬅ Torna alla Mappa</a>
+    </div>
+
+    <footer>
+        <div class="container" style="text-align: center; padding: 30px;">
+            <div class="copyright">&copy; 2025 Bio&CO Umbria.</div>
+        </div>
+    </footer>
+</body>
+</html>

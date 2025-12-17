@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liguria | Bio&CO</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,700;1,300&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Immagine Cinque Terre / Mare */
+        .hero-liguria {
+            background-image: url('https://tourismmedia.italia.it/is/image/mitur/20210324125900-cinqueterre-riomaggiore-istock-521206872?wid=1600&hei=900&fit=constrain,1&fmt=webp');
+            height: 60vh;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            position: relative;
+        }
+
+        .food-list { list-style: none; max-width: 800px; margin: 0 auto; }
+        .food-item {
+            background: white; padding: 20px; margin-bottom: 20px;
+            border-left: 5px solid #2E5936; 
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05); border-radius: 4px;
+            display: flex; justify-content: space-between; align-items: center;
+        }
+        .food-info h3 { margin-bottom: 5px; font-size: 1.2rem; }
+        .food-info p { color: #666; font-size: 0.95rem; }
+        .food-icon { font-size: 2rem; margin-left: 20px; }
+        .back-nav { padding: 40px 0; text-align: center; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">BIO&CO</a>
+            <nav class="nav-links">
+                <a href="index.html#progetto">Il Progetto</a>
+                <a href="index.html#rete">La Rete</a>
+                <a href="index.html#valori">Valori</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero-liguria">
+        <div class="overlay"></div>
+        <div class="container hero-content">
+            <h1>Liguria</h1>
+            <p>Una striscia di terra sospesa tra le Alpi e il Mediterraneo.</p>
+        </div>
+    </section>
+
+    <section class="mission">
+        <div class="container">
+            <div class="section-header">
+                <h2>Agricoltura Eroica</h2>
+                <p>Coltivare qui è una sfida contro la gravità.</p>
+            </div>
+            
+            <div class="mission-grid">
+                <div class="card">
+                    <div class="icon">🧱</div>
+                    <h3>I Terrazzamenti</h3>
+                    <p>I muretti a secco liguri, se messi in fila, sarebbero lunghi quanto l'equatore! Servono per coltivare viti e ulivi sui pendii ripidi.</p>
+                </div>
+                <div class="card">
+                    <div class="icon">🌿</div>
+                    <h3>Il Basilico di Prà</h3>
+                    <p>Il vero basilico genovese DOP ha foglie piccole e profumate e cresce vista mare. Guai a cuocerlo!</p>
+                </div>
+                <div class="card">
+                    <div class="icon">🐋</div>
+                    <h3>Santuario dei Cetacei</h3>
+                    <p>Il mare ligure è profondo e ricco. Davanti alla costa esiste un'area protetta dove vivono balene e delfini.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="network-section" style="background-color: #f9f9f9;">
+        <div class="container">
+            <div class="section-header">
+                <h2>Profumo di Mare e Orto</h2>
+                <p>Una cucina povera ma ricchissima di erbe aromatiche.</p>
+            </div>
+
+            <ul class="food-list">
+                <li class="food-item">
+                    <div class="food-info">
+                        <h3>Pesto Genovese</h3>
+                        <p>Solo 7 ingredienti: Basilico DOP, Aglio di Vessalico, Pinoli, Parmigiano, Pecorino, Sale e Olio EVO Ligure. Pestati nel marmo.</p>
+                    </div>
+                    <div class="food-icon">🥣</div>
+                </li>
+
+                <li class="food-item">
+                    <div class="food-info">
+                        <h3>Focaccia (Fugassa)</h3>
+                        <p>Alta due dita, piena di buchi dove si raccoglie l'olio e il sale grosso. Si inzuppa anche nel cappuccino!</p>
+                    </div>
+                    <div class="food-icon">🥖</div>
+                </li>
+
+                <li class="food-item">
+                    <div class="food-info">
+                        <h3>Trofie al Pesto</h3>
+                        <p>La pasta fresca tipica a forma di truciolo, perfetta per raccogliere il condimento. Spesso cotta con patate e fagiolini.</p>
+                    </div>
+                    <div class="food-icon">🍝</div>
+                </li>
+
+                <li class="food-item">
+                    <div class="food-info">
+                        <h3>Farinata di Ceci</h3>
+                        <p>Una torta salata sottilissima fatta solo con farina di ceci, acqua e olio, cotta nei forni a legna in grandi teglie di rame.</p>
+                    </div>
+                    <div class="food-icon">🥧</div>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <div class="back-nav">
+        <a href="index.html#rete" class="btn btn-primary">⬅ Torna alla Mappa</a>
+    </div>
+
+    <footer>
+        <div class="container" style="text-align: center; padding: 30px;">
+            <div class="copyright">&copy; 2025 Bio&CO Liguria.</div>
+        </div>
+    </footer>
+</body>
+</html>

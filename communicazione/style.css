@@ -1,0 +1,107 @@
+/* --- VARIABILI E RESET --- */
+:root {
+    --primary-green: #2E5936;
+    --light-green: #4A7A54;
+    --earth-brown: #8C6A48;
+    --cream-bg: #F9F7F2;
+    --white: #ffffff;
+    --text-dark: #333333;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--cream-bg);
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: 'Merriweather', serif;
+    color: var(black);
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+a { text-decoration: none; }
+
+/* --- HEADER --- */
+header {
+    background: var(--white);
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.nav-container { display: flex; justify-content: space-between; align-items: center; }
+.logo { font-size: 1.5rem; font-weight: 700; color: var(--primary-green); }
+.nav-links a { margin-left: 20px; color: var(--text-dark); font-weight: 600; }
+
+/* --- HERO SECTION --- */
+.hero {
+    height: 70vh;
+    background-image: url('https://images.unsplash.com/photo-1500937386664-56d1dfef3854?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex; align-items: center; justify-content: center; text-align: center;
+    color: var(--white);
+}
+
+.overlay {
+    position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(46, 89, 54, 0.6);
+}
+
+.hero-content { position: relative; z-index: 1; }
+.hero h1 { font-size: 3rem; margin-bottom: 20px; }
+.btn { display: inline-block; padding: 15px 30px; border-radius: 50px; font-weight: bold; transition: 0.3s; }
+.btn-primary { background-color: var(--earth-brown); color: var(--white); }
+.btn-primary:hover { background-color: #6d5236; transform: translateY(-3px); }
+
+/* --- MISSION --- */
+.mission { padding: 80px 0; }
+.section-header { text-align: center; margin-bottom: 50px; }
+.mission-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
+.card {
+    background: var(--white); padding: 30px; border-radius: 15px;
+    text-align: center; box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+.card .icon { font-size: 2.5rem; margin-bottom: 15px; }
+
+/* --- NUOVA SEZIONE RETE (Immagine + Menu) --- */
+.network-section {
+    padding: 60px 0;
+    background-color: #fff; /* Sfondo bianco per stacco */
+}
+
+.selector-container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 30px;
+}
+
+/* Colonna Immagine */
+.map-image-static {
+    flex: 1;
+    min-width: 280px;
+    max-width: 450px;
+}
+.region-list a {
+    display: block;       /* <--- QUESTA è la riga magica! */
+    
+    padding: 12px 20px;   /* Dà spazio attorno al testo */
+    color: #444;
+    border-bottom: 1px solid #eee; /* La riga grigia tra un link e l'altro */
+    text-decoration: none; /* Toglie la sottolineatura blu brutta */
+}

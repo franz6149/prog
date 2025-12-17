@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Friuli Venezia Giulia | Bio&CO</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,700;1,300&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Immagine vigneti Collio o Montagne Friulane */
+        .hero-friuli {
+            background-image: url('https://www.claudiadarin.it/public/TRAVEL%20TOP%20TIPS/FRIULI%20E%20TRIESTE/pALMANOVA.jpg');
+            height: 60vh;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            position: relative;
+        }
+
+        .food-list { list-style: none; max-width: 800px; margin: 0 auto; }
+        .food-item {
+            background: white; padding: 20px; margin-bottom: 20px;
+            border-left: 5px solid #2E5936; 
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05); border-radius: 4px;
+            display: flex; justify-content: space-between; align-items: center;
+        }
+        .food-info h3 { margin-bottom: 5px; font-size: 1.2rem; }
+        .food-info p { color: #666; font-size: 0.95rem; }
+        .food-icon { font-size: 2rem; margin-left: 20px; }
+        .back-nav { padding: 40px 0; text-align: center; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">BIO&CO</a>
+            <nav class="nav-links">
+                <a href="index.html#progetto">Il Progetto</a>
+                <a href="index.html#rete">La Rete</a>
+                <a href="index.html#valori">Valori</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero-friuli">
+        <div class="overlay"></div>
+        <div class="container hero-content">
+            <h1>Friuli Venezia Giulia</h1>
+            <p>Dove i venti dell'Est incontrano il mare Adriatico.</p>
+        </div>
+    </section>
+
+    <section class="mission">
+        <div class="container">
+            <div class="section-header">
+                <h2>Terra di Confine</h2>
+                <p>Un crocevia di popoli latini, slavi e germanici.</p>
+            </div>
+            
+            <div class="mission-grid">
+                <div class="card">
+                    <div class="icon">💨</div>
+                    <h3>Il segreto di San Daniele</h3>
+                    <p>Perché il prosciutto è così buono? Merito del microclima: qui l'aria fresca delle Alpi incontra quella umida dell'Adriatico.</p>
+                </div>
+                <div class="card">
+                    <div class="icon">🍷</div>
+                    <h3>Vini "Orange"</h3>
+                    <p>Nel Collio e sul Carso si producono vini bianchi macerati sulle bucce (Orange Wines), una tecnica antica tornata di moda.</p>
+                </div>
+                <div class="card">
+                    <div class="icon">☕</div>
+                    <h3>Trieste e il Caffè</h3>
+                    <p>Trieste è la capitale italiana del caffè. Qui il caffè ha un lessico tutto suo: un "capo in b" è un macchiato in vetro!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="network-section" style="background-color: #f9f9f9;">
+        <div class="container">
+            <div class="section-header">
+                <h2>Sapori Forti</h2>
+                <p>Formaggi cotti, dolci speziati e salumi unici.</p>
+            </div>
+
+            <ul class="food-list">
+                <li class="food-item">
+                    <div class="food-info">
+                        <h3>Frico con Patate</h3>
+                        <p>Il re della cucina friulana. Un tortino di formaggio Montasio e patate, cotto in padella finché non fa la crosticina croccante.</p>
+                    </div>
+                    <div class="food-icon">🧀</div>
+                </li>
+
+                <li class="food-item">
+                    <div class="food-info">
+                        <h3>Cjarsons</h3>
+                        <p>Ravioli della Carnia dal sapore agrodolce. Il ripieno ha erbe, uvetta, cacao e cannella, conditi con burro fuso.</p>
+                    </div>
+                    <div class="food-icon">🍬</div>
+                </li>
+
+                <li class="food-item">
+                    <div class="food-info">
+                        <h3>Prosciutto San Daniele DOP</h3>
+                        <p>Dolce, delicato e rosato. Si riconosce subito perché viene venduto con lo zampino attaccato alla coscia.</p>
+                    </div>
+                    <div class="food-icon">🍖</div>
+                </li>
+
+                <li class="food-item">
+                    <div class="food-info">
+                        <h3>Gubana</h3>
+                        <p>Il dolce delle feste delle Valli del Natisone. Una pasta lievitata ripiena di noci, uvetta, pinoli e grappa.</p>
+                    </div>
+                    <div class="food-icon">🥮</div>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <div class="back-nav">
+        <a href="index.html#rete" class="btn btn-primary">⬅ Torna alla Mappa</a>
+    </div>
+
+    <footer>
+        <div class="container" style="text-align: center; padding: 30px;">
+            <div class="copyright">&copy; 2025 Bio&CO Friuli V.G.</div>
+        </div>
+    </footer>
+</body>
+</html>

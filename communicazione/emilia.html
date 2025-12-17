@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emilia Romagna | Bio&CO</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,700;1,300&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Immagine Colline Emiliane / Bologna */
+        .hero-emilia {
+            background-image: url('https://www.immobiliare.it/news/app/uploads/2025/03/Perche-lEmilia-Romagna-si-chiama-cosi.jpg');
+            height: 60vh;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            position: relative;
+        }
+
+        .food-list { list-style: none; max-width: 800px; margin: 0 auto; }
+        .food-item {
+            background: white; padding: 20px; margin-bottom: 20px;
+            border-left: 5px solid #2E5936; 
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05); border-radius: 4px;
+            display: flex; justify-content: space-between; align-items: center;
+        }
+        .food-info h3 { margin-bottom: 5px; font-size: 1.2rem; }
+        .food-info p { color: #666; font-size: 0.95rem; }
+        .food-icon { font-size: 2rem; margin-left: 20px; }
+        .back-nav { padding: 40px 0; text-align: center; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">BIO&CO</a>
+            <nav class="nav-links">
+                <a href="index.html#progetto">Il Progetto</a>
+                <a href="index.html#rete">La Rete</a>
+                <a href="index.html#valori">Valori</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero-emilia">
+        <div class="overlay"></div>
+        <div class="container hero-content">
+            <h1>Emilia Romagna</h1>
+            <p>La Food Valley d'Italia: pasta fresca, salumi e convivialità.</p>
+        </div>
+    </section>
+
+    <section class="mission">
+        <div class="container">
+            <div class="section-header">
+                <h2>Il Cuore Gastronomico</h2>
+                <p>Nessun'altra regione al mondo ha così tante DOP e IGP.</p>
+            </div>
+            
+            <div class="mission-grid">
+                <div class="card">
+                    <div class="icon">🧀</div>
+                    <h3>Una Forma da 40kg</h3>
+                    <p>Per fare una sola forma di Parmigiano Reggiano servono circa 550 litri di latte. È stagionato almeno 12 mesi, ma arriva anche a 100!</p>
+                </div>
+                <div class="card">
+                    <div class="icon">🏺</div>
+                    <h3>L'Oro Nero di Modena</h3>
+                    <p>L'Aceto Balsamico Tradizionale invecchia in botti di legni diversi (rovere, castagno, ciliegio) per almeno 12 o 25 anni.</p>
+                </div>
+                <div class="card">
+                    <div class="icon">🍝</div>
+                    <h3>La Sfoglia Perfetta</h3>
+                    <p>La tradizione vuole che la sfoglia della pasta fresca sia tirata al mattarello finché non diventa trasparente abbastanza da "vederci San Luca".</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="network-section" style="background-color: #f9f9f9;">
+        <div class="container">
+            <div class="section-header">
+                <h2>I Pilastri della Tavola</h2>
+                <p>Piatti che il mondo ci invidia, fatti come una volta.</p>
+            </div>
+
+            <ul class="food-list">
+                <li class="food-item">
+                    <div class="food-info">
+                        <h3>Tortellini in Brodo</h3>
+                        <p>Il "bellico di Venere". Piccoli scrigni di pasta ripieni di lombo, mortadella e prosciutto, serviti rigorosamente in brodo di cappone.</p>
+                    </div>
+                    <div class="food-icon">🍜</div>
+                </li>
+
+                <li class="food-item">
+                    <div class="food-info">
+                        <h3>Piadina Romagnola IGP</h3>
+                        <p>Il pane dei romagnoli. Sottile a Rimini, più alta a Forlì, perfetta con Squacquerone e Rucola.</p>
+                    </div>
+                    <div class="food-icon">🥪</div>
+                </li>
+
+                <li class="food-item">
+                    <div class="food-info">
+                        <h3>Tagliatelle al Ragù</h3>
+                        <p>Non dite "Bolognese Sauce"! Il vero ragù richiede ore di cottura (pippiare) e un mix di carni scelte.</p>
+                    </div>
+                    <div class="food-icon">🍝</div>
+                </li>
+
+                <li class="food-item">
+                    <div class="food-info">
+                        <h3>Mortadella Bologna</h3>
+                        <p>Profumata, rosa e con i cubetti di grasso bianco. Da mangiare a cubetti o dentro una rosetta calda.</p>
+                    </div>
+                    <div class="food-icon">🥓</div>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <div class="back-nav">
+        <a href="index.html#rete" class="btn btn-primary">⬅ Torna alla Mappa</a>
+    </div>
+
+    <footer>
+        <div class="container" style="text-align: center; padding: 30px;">
+            <div class="copyright">&copy; 2025 Bio&CO Emilia Romagna.</div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sicilia | Bio&CO</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,700;1,300&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Immagine Mare / Etna / Aranci */
+        .hero-sicilia {
+            background-image: url('https://www.ignas.com/it/blog/wp-content/uploads/2017/02/sicilia-a-360.jpg');
+            height: 60vh;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            position: relative;
+        }
+
+        .food-list { list-style: none; max-width: 800px; margin: 0 auto; }
+        .food-item {
+            background: white; padding: 20px; margin-bottom: 20px;
+            border-left: 5px solid #2E5936; 
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05); border-radius: 4px;
+            display: flex; justify-content: space-between; align-items: center;
+        }
+        .food-info h3 { margin-bottom: 5px; font-size: 1.2rem; }
+        .food-info p { color: #666; font-size: 0.95rem; }
+        .food-icon { font-size: 2rem; margin-left: 20px; }
+        .back-nav { padding: 40px 0; text-align: center; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">BIO&CO</a>
+            <nav class="nav-links">
+                <a href="index.html#progetto">Il Progetto</a>
+                <a href="index.html#rete">La Rete</a>
+                <a href="index.html#valori">Valori</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero-sicilia">
+        <div class="overlay"></div>
+        <div class="container hero-content">
+            <h1>Sicilia</h1>
+            <p>Un'isola che è un continente. Sole, sale e agrumi.</p>
+        </div>
+    </section>
+
+    <section class="mission">
+        <div class="container">
+            <div class="section-header">
+                <h2>Il Giardino del Mediterraneo</h2>
+                <p>Arabi, Normanni e Greci hanno lasciato qui i loro sapori.</p>
+            </div>
+            
+            <div class="mission-grid">
+                <div class="card">
+                    <div class="icon">🍊</div>
+                    <h3>Arance Rosse IGP</h3>
+                    <p>Grazie all'escursione termica dell'Etna, le arance qui sviluppano gli antociani che le rendono rosse e ricchissime di salute.</p>
+                </div>
+                <div class="card">
+                    <div class="icon">🧂</div>
+                    <h3>Il Sale di Trapani</h3>
+                    <p>Raccolto a mano nelle saline millenarie, dove i mulini a vento lavorano ancora. Un sale marino integrale e dolcissimo.</p>
+                </div>
+                <div class="card">
+                    <div class="icon">🥜</div>
+                    <h3>L'Oro Verde di Bronte</h3>
+                    <p>Il Pistacchio di Bronte cresce sulla lava dell'Etna. Viene raccolto a mano solo ogni due anni. Unico al mondo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="network-section" style="background-color: #f9f9f9;">
+        <div class="container">
+            <div class="section-header">
+                <h2>Barocco nel Piatto</h2>
+                <p>Cucina ricca, colorata e indimenticabile.</p>
+            </div>
+
+            <ul class="food-list">
+                <li class="food-item">
+                    <div class="food-info">
+                        <h3>Arancino (o Arancina)</h3>
+                        <p>Il re dello street food. Riso allo zafferano fritto, ripieno di ragù, piselli o burro. La forma cambia da città a città.</p>
+                    </div>
+                    <div class="food-icon">🍙</div>
+                </li>
+
+                <li class="food-item">
+                    <div class="food-info">
+                        <h3>Pasta alla Norma</h3>
+                        <p>Dedicata all'opera di Bellini. Pomodoro, melanzane fritte, ricotta salata grattugiata e basilico. Un capolavoro.</p>
+                    </div>
+                    <div class="food-icon">🍆</div>
+                </li>
+
+                <li class="food-item">
+                    <div class="food-info">
+                        <h3>Caponata</h3>
+                        <p>Un trionfo agrodolce di melanzane, sedano, capperi e olive. Ogni famiglia ha la sua ricetta segreta (c'è chi mette il cacao!).</p>
+                    </div>
+                    <div class="food-icon">🥗</div>
+                </li>
+
+                <li class="food-item">
+                    <div class="food-info">
+                        <h3>Cannolo Siciliano</h3>
+                        <p>Cialda fritta croccante ripiena di ricotta di pecora zuccherata. Diffidate dalle imitazioni: va riempito al momento!</p>
+                    </div>
+                    <div class="food-icon">🍮</div>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <div class="back-nav">
+        <a href="index.html#rete" class="btn btn-primary">⬅ Torna alla Mappa</a>
+    </div>
+
+    <footer>
+        <div class="container" style="text-align: center; padding: 30px;">
+            <div class="copyright">&copy; 2025 Bio&CO Sicilia.</div>
+        </div>
+    </footer>
+</body>
+</html>

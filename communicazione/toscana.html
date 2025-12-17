@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toscana | Bio&CO</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,700;1,300&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Immagine Colline Val d'Orcia */
+        .hero-toscana {
+            background-image: url('https://images.unsplash.com/photo-1506368249639-73a05d6f6488?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80');
+            height: 60vh;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            position: relative;
+        }
+
+        .food-list { list-style: none; max-width: 800px; margin: 0 auto; }
+        .food-item {
+            background: white; padding: 20px; margin-bottom: 20px;
+            border-left: 5px solid #2E5936; 
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05); border-radius: 4px;
+            display: flex; justify-content: space-between; align-items: center;
+        }
+        .food-info h3 { margin-bottom: 5px; font-size: 1.2rem; }
+        .food-info p { color: #666; font-size: 0.95rem; }
+        .food-icon { font-size: 2rem; margin-left: 20px; }
+        .back-nav { padding: 40px 0; text-align: center; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">BIO&CO</a>
+            <nav class="nav-links">
+                <a href="index.html#progetto">Il Progetto</a>
+                <a href="index.html#rete">La Rete</a>
+                <a href="index.html#valori">Valori</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero-toscana">
+        <div class="overlay"></div>
+        <div class="container hero-content">
+            <h1>Toscana</h1>
+            <p>Arte, cipressi e una cucina povera diventata leggenda.</p>
+        </div>
+    </section>
+
+    <section class="mission">
+        <div class="container">
+            <div class="section-header">
+                <h2>Il Rinascimento a Tavola</h2>
+                <p>Una terra dove ogni ingrediente ha una storia secolare.</p>
+            </div>
+            
+            <div class="mission-grid">
+                <div class="card">
+                    <div class="icon">🍞</div>
+                    <h3>Il Pane "Sciocco"</h3>
+                    <p>Il pane toscano è senza sale. La leggenda dice che nel Medioevo i pisani bloccarono il commercio del sale per dispetto ai fiorentini!</p>
+                </div>
+                <div class="card">
+                    <div class="icon">🐂</div>
+                    <h3>Il Gigante Bianco</h3>
+                    <p>La Chianina è una delle razze bovine più antiche e grandi al mondo. Pascola libera nella Val di Chiana ed è un monumento nazionale.</p>
+                </div>
+                <div class="card">
+                    <div class="icon">🐓</div>
+                    <h3>Gallo Nero</h3>
+                    <p>Il simbolo del Chianti Classico nasce da una leggenda medievale su una gara tra cavalieri svegliati al canto del gallo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="network-section" style="background-color: #f9f9f9;">
+        <div class="container">
+            <div class="section-header">
+                <h2>Non si Butta Via Nulla</h2>
+                <p>La vera cucina toscana è l'arte del recupero.</p>
+            </div>
+
+            <ul class="food-list">
+                <li class="food-item">
+                    <div class="food-info">
+                        <h3>Ribollita</h3>
+                        <p>Zuppa di pane raffermo, cavolo nero e fagioli cannellini. Si chiama così perché veniva riscaldata (ribollita) nei giorni successivi.</p>
+                    </div>
+                    <div class="food-icon">🍲</div>
+                </li>
+
+                <li class="food-item">
+                    <div class="food-info">
+                        <h3>Bistecca alla Fiorentina</h3>
+                        <p>Alta almeno 4 dita, cottura al sangue rigorosa. La carne deve essere frollata a lungo per diventare tenera come il burro.</p>
+                    </div>
+                    <div class="food-icon">🥩</div>
+                </li>
+
+                <li class="food-item">
+                    <div class="food-info">
+                        <h3>Pappa al Pomodoro</h3>
+                        <p>Pomodori maturi, pane vecchio, aglio, basilico e tantissimo olio EVO toscano. Semplice e commovente.</p>
+                    </div>
+                    <div class="food-icon">🍅</div>
+                </li>
+
+                <li class="food-item">
+                    <div class="food-info">
+                        <h3>Cantucci e Vin Santo</h3>
+                        <p>Biscotti secchi alle mandorle, durissimi. Vanno obbligatoriamente inzuppati nel vino dolce liquoroso.</p>
+                    </div>
+                    <div class="food-icon">🍷</div>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <div class="back-nav">
+        <a href="index.html#rete" class="btn btn-primary">⬅ Torna alla Mappa</a>
+    </div>
+
+    <footer>
+        <div class="container" style="text-align: center; padding: 30px;">
+            <div class="copyright">&copy; 2025 Bio&CO Toscana.</div>
+        </div>
+    </footer>
+</body>
+</html>

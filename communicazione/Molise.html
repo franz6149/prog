@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Molise | Bio&CO</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,700;1,300&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Immagine Colline Molisane */
+        .hero-molise {
+            background-image: url('https://www.mondoginolisa.it/wp-content/uploads/2024/07/DJI_0014-1024x576-1.jpg');
+            height: 60vh;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            position: relative;
+        }
+
+        .food-list { list-style: none; max-width: 800px; margin: 0 auto; }
+        .food-item {
+            background: white; padding: 20px; margin-bottom: 20px;
+            border-left: 5px solid #2E5936; 
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05); border-radius: 4px;
+            display: flex; justify-content: space-between; align-items: center;
+        }
+        .food-info h3 { margin-bottom: 5px; font-size: 1.2rem; }
+        .food-info p { color: #666; font-size: 0.95rem; }
+        .food-icon { font-size: 2rem; margin-left: 20px; }
+        .back-nav { padding: 40px 0; text-align: center; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">BIO&CO</a>
+            <nav class="nav-links">
+                <a href="index.html#progetto">Il Progetto</a>
+                <a href="index.html#rete">La Rete</a>
+                <a href="index.html#valori">Valori</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero-molise">
+        <div class="overlay"></div>
+        <div class="container hero-content">
+            <h1>Molise</h1>
+            <p>Piccolo, selvaggio e autentico. Il Molise esiste ed è buonissimo.</p>
+        </div>
+    </section>
+
+    <section class="mission">
+        <div class="container">
+            <div class="section-header">
+                <h2>Natura Incontaminata</h2>
+                <p>Una regione dove il tempo sembra essersi fermato.</p>
+            </div>
+            
+            <div class="mission-grid">
+                <div class="card">
+                    <div class="icon">🐑</div>
+                    <h3>La Transumanza</h3>
+                    <p>I "Tratturi" (vie d'erba) del Molise sono Patrimonio UNESCO. Qui si spostano ancora le greggi a piedi verso la Puglia.</p>
+                </div>
+                <div class="card">
+                    <div class="icon">🍄</div>
+                    <h3>Il Tartufo Bianco</h3>
+                    <p>Pochi lo sanno, ma il 40% del tartufo bianco pregiato italiano proviene dai boschi del Molise, anche se spesso viene venduto altrove!</p>
+                </div>
+                <div class="card">
+                    <div class="icon">🍇</div>
+                    <h3>Tintilia</h3>
+                    <p>Un vitigno autoctono salvato dall'estinzione. Dà un vino rosso rubino, speziato e dal carattere forte come i molisani.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="network-section" style="background-color: #f9f9f9;">
+        <div class="container">
+            <div class="section-header">
+                <h2>Cucina Casereccia</h2>
+                <p>Piatti che sanno di casa, latte fresco e grano.</p>
+            </div>
+
+            <ul class="food-list">
+                <li class="food-item">
+                    <div class="food-info">
+                        <h3>Cavatelli</h3>
+                        <p>La pasta molisana per eccellenza. Incavati a mano con le dita (uno a uno!), perfetti per raccogliere il ragù di carne.</p>
+                    </div>
+                    <div class="food-icon">🍜</div>
+                </li>
+
+                <li class="food-item">
+                    <div class="food-info">
+                        <h3>Pampanella</h3>
+                        <p>Street food piccante. Carne di maiale marinata nel peperoncino dolce e piccante e aglio, poi cotta al forno.</p>
+                    </div>
+                    <div class="food-icon">🍖</div>
+                </li>
+
+                <li class="food-item">
+                    <div class="food-info">
+                        <h3>Caciocavallo di Agnone</h3>
+                        <p>Formaggio stagionato a pasta filata. La sua forma a pera è iconica. Agnone è famosa anche per le campane!</p>
+                    </div>
+                    <div class="food-icon">🧀</div>
+                </li>
+
+                <li class="food-item">
+                    <div class="food-info">
+                        <h3>Brodetto alla Termolese</h3>
+                        <p>Zuppa di pesce fresco dell'Adriatico con pomodoro e peperone fresco. Non si usa aceto come in altre versioni.</p>
+                    </div>
+                    <div class="food-icon">🐟</div>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <div class="back-nav">
+        <a href="index.html#rete" class="btn btn-primary">⬅ Torna alla Mappa</a>
+    </div>
+
+    <footer>
+        <div class="container" style="text-align: center; padding: 30px;">
+            <div class="copyright">&copy; 2025 Bio&CO Molise.</div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veneto | Bio&CO</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,700;1,300&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Immagine Venezia / Laguna / Colline */
+        .hero-veneto {
+            background-image: url('https://www.italia.it/content/dam/tdh/it/interests/veneto/venezia/murano/murano-e-larte-del-vetro/media/20210318143606-murano-isola-shutterstock-720444505.jpg');
+            height: 60vh;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            position: relative;
+        }
+
+        .food-list { list-style: none; max-width: 800px; margin: 0 auto; }
+        .food-item {
+            background: white; padding: 20px; margin-bottom: 20px;
+            border-left: 5px solid #2E5936; 
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05); border-radius: 4px;
+            display: flex; justify-content: space-between; align-items: center;
+        }
+        .food-info h3 { margin-bottom: 5px; font-size: 1.2rem; }
+        .food-info p { color: #666; font-size: 0.95rem; }
+        .food-icon { font-size: 2rem; margin-left: 20px; }
+        .back-nav { padding: 40px 0; text-align: center; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">BIO&CO</a>
+            <nav class="nav-links">
+                <a href="index.html#progetto">Il Progetto</a>
+                <a href="index.html#rete">La Rete</a>
+                <a href="index.html#valori">Valori</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero-veneto">
+        <div class="overlay"></div>
+        <div class="container hero-content">
+            <h1>Veneto</h1>
+            <p>Tra le Dolomiti e la Laguna: sapori di terra e di mare.</p>
+        </div>
+    </section>
+
+    <section class="mission">
+        <div class="container">
+            <div class="section-header">
+                <h2>Eccellenze Venete</h2>
+                <p>Una regione ricca di contrasti e di storia culinaria.</p>
+            </div>
+            
+            <div class="mission-grid">
+                <div class="card">
+                    <div class="icon">🥗</div>
+                    <h3>Il Fiore d'Inverno</h3>
+                    <p>Il Radicchio Rosso di Treviso IGP è croccante e leggermente amaro. Cresce col freddo e si imbianca nell'acqua di risorgiva.</p>
+                </div>
+                <div class="card">
+                    <div class="icon">🐟</div>
+                    <h3>La Via del Baccalà</h3>
+                    <p>Lo stoccafisso arrivò qui grazie ai mercanti veneziani dal Nord Europa. Oggi il Baccalà mantecato è sacro a Venezia.</p>
+                </div>
+                <div class="card">
+                    <div class="icon">🍇</div>
+                    <h3>Le Colline UNESCO</h3>
+                    <p>Le colline del Prosecco di Conegliano e Valdobbiadene sono un paesaggio culturale unico, ricamato dai vigneti.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="network-section" style="background-color: #f9f9f9;">
+        <div class="container">
+            <div class="section-header">
+                <h2>Cosa Assaggiare</h2>
+                <p>I piatti della tradizione veneta da scoprire.</p>
+            </div>
+
+            <ul class="food-list">
+                <li class="food-item">
+                    <div class="food-info">
+                        <h3>Risi e Bisi</h3>
+                        <p>Né risotto, né minestra. Un piatto primaverile regale (era per il Doge!) a base di riso e piselli freschi.</p>
+                    </div>
+                    <div class="food-icon">🍚</div>
+                </li>
+
+                <li class="food-item">
+                    <div class="food-info">
+                        <h3>Sarde in Saor</h3>
+                        <p>Sarde fritte e marinate con cipolle in agrodolce, pinoli e uvetta. Un sapore antico nato per conservare il pesce.</p>
+                    </div>
+                    <div class="food-icon">🐟</div>
+                </li>
+
+                <li class="food-item">
+                    <div class="food-info">
+                        <h3>Bigoli in Salsa</h3>
+                        <p>Grossi spaghetti ruvidi fatti al torchio, conditi con una salsa semplicissima ma gustosa di acciughe e cipolle.</p>
+                    </div>
+                    <div class="food-icon">🍝</div>
+                </li>
+
+                <li class="food-item">
+                    <div class="food-info">
+                        <h3>Tiramisù</h3>
+                        <p>Nato a Treviso, è il dolce italiano più famoso al mondo. Savoiardi, caffè, mascarpone e cacao. Niente panna!</p>
+                    </div>
+                    <div class="food-icon">☕</div>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <div class="back-nav">
+        <a href="index.html#rete" class="btn btn-primary">⬅ Torna alla Mappa</a>
+    </div>
+
+    <footer>
+        <div class="container" style="text-align: center; padding: 30px;">
+            <div class="copyright">&copy; 2025 Bio&CO Veneto.</div>
+        </div>
+    </footer>
+</body>
+</html>

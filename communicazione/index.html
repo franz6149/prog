@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bio&CO | Valore al Territorio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,700;1,300&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <a href="#" class="logo">BIO&CO</a>
+            <nav class="nav-links">
+                <a href="#progetto">Il Progetto</a>
+                <a href="#rete">La Rete</a>
+                <a href="#valori">Il Nostro "NO"</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="overlay"></div>
+        <div class="container hero-content">
+            <h1>Più di un Supermercato. <br>Una Rivoluzione.</h1>
+            <p>Restituiamo valore al territorio italiano e alla tua salute.<br>Niente cibi ultra-processati, niente chilometri inutili.</p>
+            <a href="#rete" class="btn btn-primary">Trova i Produttori</a>
+        </div>
+    </section>
+
+    <section id="progetto" class="mission">
+        <div class="container">
+            <div class="section-header">
+                <h2>Il Nostro Impegno</h2>
+                <p>Non siamo un semplice punto vendita. Siamo un ecosistema.</p>
+            </div>
+            
+            <div class="mission-grid">
+                <div class="card">
+                    <div class="icon">🌱</div>
+                    <h3>Benessere Ecologico</h3>
+                    <p>Agricoltura rigenerativa che nutre il suolo invece di impoverirlo.</p>
+                </div>
+                <div class="card">
+                    <div class="icon">🤝</div>
+                    <h3>Benessere Sociale</h3>
+                    <p>Filiera corta e trasparente: conosciamo ogni singolo fornitore.</p>
+                </div>
+                <div class="card">
+                    <div class="icon">❤️</div>
+                    <h3>Benessere Fisico</h3>
+                    <p>Cibo vivo, senza chimica, per nutrire davvero il tuo corpo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="rete" class="network-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>La Nostra Rete Italiana</h2>
+                <p>Seleziona la tua zona per scoprire le eccellenze del territorio.</p>
+            </div>
+
+            <div class="selector-container">
+                
+                <div class="map-image-static">
+                    <img src="italy.png" alt="Mappa Italia Bio&CO">
+                </div>
+
+                <div class="region-menu">
+                    
+                    <details class="zone-card">
+                        <summary>🏔️ Nord Italia</summary>
+                        <div class="region-list">
+                            <a href="emilia.html">Emilia Romagna</a>
+                            <a href="friuli.HTML">Friuli Venezia Giulia</a>
+                            <a href="trentino.html">Trentino Alto Adige</a>
+                            <a href="liguria.html">Liguria</a>
+                            <a href="lombardia.html">Lombardia</a>
+                            <a href="piemonte.html">Piemonte</a>
+                            <a href="val d'aosta.html">Valle d'Aosta</a>
+                            <a href="veneto.html">Veneto</a>   
+                        </div>
+                    </details>
+
+                    <details class="zone-card">
+                        <summary>🌻 Centro Italia</summary>
+                        <div class="region-list">
+                            <a href="abruzzo.html">Abruzzo</a>
+                            <a href="lazio.html">Lazio</a>
+                            <a href="marche.html">Marche</a>
+                            <a href="toscana.html">Toscana</a>
+                            <a href="umbria.html">Umbria</a>
+                        </div>
+                    </details>
+
+                    <details class="zone-card">
+                        <summary>☀️ Sud e Isole</summary>
+                        <div class="region-list">
+                            <a href="Basilicata.html">Basilicata</a>
+                            <a href="Calabria.html">Calabria</a>
+                            <a href="Campania.html">Campania</a>
+                            <a href ="Molise.html">Molise</a>
+                            <a href="Puglia.html">Puglia</a>
+                            <a href="Sardegna.html">Sardegna</a>
+                            <a href="Sicilia.html">Sicilia</a>  
+                        </div>
+                    </details>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <section style="background-color: #fdfbf7; padding: 60px 0; text-align: center; border-top: 1px solid #e0e0e0;">
+    <div class="container">
+        <h2 style="color: #2E5936; margin-bottom: 10px;">📅 Il Calendario della Biodiversità</h2>
+        <p style="margin-bottom: 30px; color: #666;">Scegli un mese e scopri le eccellenze regionali pronte per la raccolta.</p>
+
+        <div style="margin-bottom: 40px; display: flex; justify-content: center; gap: 10px; flex-wrap: wrap;">
+            <button class="month-btn active" onclick="openMonth(event, 'Gennaio')">GENNAIO</button>
+            <button class="month-btn" onclick="openMonth(event, 'Febbraio')">FEBBRAIO</button>
+            <button class="month-btn" onclick="openMonth(event, 'Marzo')">MARZO</button>
+            <button class="month-btn active" onclick="openMonth(event, 'Aprile')">APRILE</button>
+            <button class="month-btn" onclick="openMonth(event, 'Maggio')">MAGGIO</button>
+            <button class="month-btn" onclick="openMonth(event, 'Giugno')">GIUGNO</button>
+            <button class="month-btn active" onclick="openMonth(event, 'Luglio')">LUGLIO</button>
+            <button class="month-btn" onclick="openMonth(event, 'Agosto')">AGOSTO</button>
+            <button class="month-btn" onclick="openMonth(event, 'Settembre')">SETTEMBRE</button>
+            <button class="month-btn active" onclick="openMonth(event, 'Ottobre')">OTTOBRE</button>
+            <button class="month-btn" onclick="openMonth(event, 'Novembre')">NOVEMBRE</button>
+            <button class="month-btn" onclick="openMonth(event, 'Dicembre')">DICEMBRE</button>
+            </div>
+
+        <div id="Gennaio" class="month-content" style="display: block;">
+            <h3 style="color: #8C6A48; margin-bottom: 20px;">❄️ Nel cesto di Gennaio</h3>
+            <div style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap;">
+                
+                <div class="season-card">
+                    <div class="card-icon">🍊</div>
+                    <span class="region-badge">SICILIA</span>
+                    <h3>Arancia Rossa IGP</h3>
+                    <p>Polpa sanguigna e succosa, ricca di antociani. Il sole dell'Etna in inverno.</p>
+                </div>
+
+                <div class="season-card">
+                    <div class="card-icon">🥬</div>
+                    <span class="region-badge">VENETO</span>
+                    <h3>Radicchio Tardivo</h3>
+                    <p>Il "Re d'Inverno". Foglie croccanti e amarognole, coltivate con acqua di risorgiva.</p>
+                </div>
+
+                <div class="season-card">
+                    <div class="card-icon">🥦</div>
+                    <span class="region-badge">LAZIO</span>
+                    <h3>Broccolo Romanesco</h3>
+                    <p>Una scultura naturale a spirale. Gusto delicato, perfetto ripassato in padella.</p>
+                </div>
+
+                <div class="season-card">
+                    <div class="card-icon">🌿</div>
+                    <span class="region-badge">PIEMONTE</span>
+                    <h3>Cardo Gobbo</h3>
+                    <p>Coltivato sotto terra per diventare tenero e bianco. Indispensabile per la Bagna Cauda.</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="Febbraio" class="month-content" style="display: none;">
+            <h3 style="color: #8C6A48; margin-bottom: 20px;">🎭 Nel cesto di Febbraio</h3>
+            <div style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap;">
+                
+                <div class="season-card">
+                    <div class="card-icon">🥬</div>
+                    <span class="region-badge">PUGLIA</span>
+                    <h3>Cime di Rapa</h3>
+                    <p>Il momento migliore per gustarle. Piccanti e ferrose, ideali con le orecchiette.</p>
+                </div>
+
+                <div class="season-card">
+                    <div class="card-icon">🍋</div>
+                    <span class="region-badge">CAMPANIA</span>
+                    <h3>Limone di Sorrento</h3>
+                    <p>La buccia è ricca di oli essenziali profumatissimi. Inizia la raccolta principale.</p>
+                </div>
+
+                 <div class="season-card">
+                    <div class="card-icon">🧅</div>
+                    <span class="region-badge">CALABRIA</span>
+                    <h3>Cipollotto</h3>
+                    <p>I primi cipollotti dolci di Tropea iniziano a fare capolino dalla sabbia.</p>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <div id="Marzo" class="month-content" style="display: none;">
+    <h3 style="color: #8C6A48; margin-bottom: 20px;">🌱 Nel cesto di Marzo</h3>
+    <div style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap;">
+        
+        <div class="season-card">
+            <div class="card-icon">🥬</div>
+            <span class="region-badge">LIGURIA</span>
+            <h3>Asparago Violetto</h3>
+            <p>Una rarità di Albenga. Colore viola intenso e sapore delicato, morbido e burroso.</p>
+        </div>
+
+        <div class="season-card">
+            <div class="card-icon">🌿</div>
+            <span class="region-badge">LAZIO</span>
+            <h3>Carciofo Romanesco</h3>
+            <p>La "Mammola". Tondo, senza spine e tenerissimo. Si mangia tutto, anche il gambo!</p>
+        </div>
+
+        <div class="season-card">
+            <div class="card-icon">🧅</div>
+            <span class="region-badge">CAMPANIA</span>
+            <h3>Cipollotto Nocerino</h3>
+            <p>Dolce e tenero, perfetto da mangiare crudo nelle prime insalate primaverili.</p>
+        </div>
+
+        <div class="season-card">
+            <div class="card-icon">🥬</div>
+            <span class="region-badge">VENETO</span>
+            <h3>Agretti</h3>
+            <p>O "Barba di Frate". Erba di campo saporita e ricca di sali minerali, leggermente acidula.</p>
+        </div>
+    </div>
+</div>
+
+<div id="Aprile" class="month-content" style="display: none;">
+    <h3 style="color: #8C6A48; margin-bottom: 20px;">🌸 Nel cesto di Aprile</h3>
+    <div style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap;">
+        
+        <div class="season-card">
+            <div class="card-icon">🟢</div>
+            <span class="region-badge">VENETO</span>
+            <h3>Piselli di Lumignano</h3>
+            <p>Dolcissimi baccelli che i Dogi di Venezia amavano nel piatto "Risi e Bisi".</p>
+        </div>
+
+        <div class="season-card">
+            <div class="card-icon">🥔</div>
+            <span class="region-badge">SICILIA</span>
+            <h3>Patata Novella</h3>
+            <p>Dalla zona di Siracusa. Piccola, buccia sottilissima che si mangia, polpa gialla e dolce.</p>
+        </div>
+
+        <div class="season-card">
+            <div class="card-icon">🍓</div>
+            <span class="region-badge">BASILICATA</span>
+            <h3>Fragola Candonga</h3>
+            <p>La "Rossa del Metapontino". Profumo intenso e dolcezza naturale superiore.</p>
+        </div>
+
+        <div class="season-card">
+            <div class="card-icon">🫘</div>
+            <span class="region-badge">TOSCANA</span>
+            <h3>Fave Fresche</h3>
+            <p>Da mangiare crude con il pecorino toscano durante le scampagnate di Pasquetta.</p>
+        </div>
+    </div>
+</div>
+
+<div id="Maggio" class="month-content" style="display: none;">
+    <h3 style="color: #8C6A48; margin-bottom: 20px;">☀️ Nel cesto di Maggio</h3>
+    <div style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap;">
+        
+        <div class="season-card">
+            <div class="card-icon">🍒</div>
+            <span class="region-badge">PUGLIA</span>
+            <h3>Ciliegia Ferrovia</h3>
+            <p>Grossa, croccante e succosa. La regina delle ciliegie di Turi e Conversano.</p>
+        </div>
+
+        <div class="season-card">
+            <div class="card-icon">🥒</div>
+            <span class="region-badge">ABRUZZO</span>
+            <h3>Zucchina con Fiore</h3>
+            <p>Tenerissime e dolci. Il fiore va fritto in pastella o ripieno di ricotta.</p>
+        </div>
+
+        <div class="season-card">
+            <div class="card-icon">🍅</div>
+            <span class="region-badge">SICILIA</span>
+            <h3>Pomodoro Ciliegino</h3>
+            <p>A Pachino inizia la raccolta dei primi grappoli dolci baciati dal sole del sud.</p>
+        </div>
+
+        <div class="season-card">
+            <div class="card-icon">🍈</div>
+            <span class="region-badge">EMILIA ROMAGNA</span>
+            <h3>Melone Mantovano</h3>
+            <p>(Zona di confine) I primi meloni retati profumati arrivano sulle tavole.</p>
+        </div>
+    </div>
+</div>
+<div id="Giugno" class="month-content" style="display: none;">
+    <h3 style="color: #8C6A48; margin-bottom: 20px;">☀️ Nel cesto di Giugno</h3>
+    <div style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap;">
+        <div class="season-card">
+            <div class="card-icon">🍑</div>
+            <span class="region-badge">EMILIA ROMAGNA</span>
+            <h3>Pesca Nettarina</h3>
+            <p>La "Pesca di Romagna IGP". Polpa gialla o bianca, pelle liscia e dolcezza unica.</p>
+        </div>
+        <div class="season-card">
+            <div class="card-icon">🟠</div>
+            <span class="region-badge">CAMPANIA</span>
+            <h3>Albicocca Vesuviana</h3>
+            <p>Piccola, punteggiata di rosso e dolcissima ("Crisommola"), cresce sulla lava.</p>
+        </div>
+        <div class="season-card">
+            <div class="card-icon">🥒</div>
+            <span class="region-badge">TOSCANA</span>
+            <h3>Zucchina Fiorentina</h3>
+            <p>Quella chiara, costoluta e con il fiore grande. Tenera e saporita.</p>
+        </div>
+        <div class="season-card">
+            <div class="card-icon">🌿</div>
+            <span class="region-badge">LIGURIA</span>
+            <h3>Basilico Genovese</h3>
+            <p>È il momento del picco aromatico per preparare il Pesto da congelare per l'inverno.</p>
+        </div>
+    </div>
+</div>
+
+<div id="Luglio" class="month-content" style="display: none;">
+    <h3 style="color: #8C6A48; margin-bottom: 20px;">🏖️ Nel cesto di Luglio</h3>
+    <div style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap;">
+        <div class="season-card">
+            <div class="card-icon">🍉</div>
+            <span class="region-badge">LAZIO</span>
+            <h3>Anguria Pontina</h3>
+            <p>Dissetante e zuccherina, coltivata nell'Agro Pontino. Il simbolo dell'estate.</p>
+        </div>
+        <div class="season-card">
+            <div class="card-icon">🍆</div>
+            <span class="region-badge">SICILIA</span>
+            <h3>Melanzana Seta</h3>
+            <p>Viola pallido, polpa bianca e senza semi amari. Perfetta per la frittura.</p>
+        </div>
+        <div class="season-card">
+            <div class="card-icon">🌶️</div>
+            <span class="region-badge">PIEMONTE</span>
+            <h3>Peperone di Carmagnola</h3>
+            <p>Giallo o Rosso intenso, carnoso e dolce. Ottimo arrostito sulla brace.</p>
+        </div>
+        <div class="season-card">
+            <div class="card-icon">🥒</div>
+            <span class="region-badge">PUGLIA</span>
+            <h3>Cetriolo Barattiere</h3>
+            <p>Una via di mezzo tra melone e cetriolo. Si mangia crudo in spiaggia, croccante e fresco.</p>
+        </div>
+    </div>
+</div>
+
+<div id="Agosto" class="month-content" style="display: none;">
+    <h3 style="color: #8C6A48; margin-bottom: 20px;">🔥 Nel cesto di Agosto</h3>
+    <div style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap;">
+        <div class="season-card">
+            <div class="card-icon">🍅</div>
+            <span class="region-badge">CAMPANIA</span>
+            <h3>San Marzano DOP</h3>
+            <p>È il momento delle conserve! Il pomodoro allungato perfetto per la salsa.</p>
+        </div>
+        <div class="season-card">
+            <div class="card-icon">🍈</div>
+            <span class="region-badge">CAMPANIA</span>
+            <h3>Fico del Cilento</h3>
+            <p>Il "Fico Bianco DOP". Si mangia fresco o si fa essiccare al sole per Natale.</p>
+        </div>
+        <div class="season-card">
+            <div class="card-icon">🟣</div>
+            <span class="region-badge">EMILIA ROMAGNA</span>
+            <h3>Susina</h3>
+            <p>Dolci e succose, ideali per marmellate o da mangiare sotto l'ombrellone.</p>
+        </div>
+        <div class="season-card">
+            <div class="card-icon">🍇</div>
+            <span class="region-badge">PUGLIA</span>
+            <h3>Uva da Tavola</h3>
+            <p>L'Uva Italia e la Vittoria iniziano a maturare, dolci e trasparenti.</p>
+        </div>
+    </div>
+</div>
+
+<div id="Settembre" class="month-content" style="display: none;">
+    <h3 style="color: #8C6A48; margin-bottom: 20px;">🍇 Nel cesto di Settembre</h3>
+    <div style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap;">
+        <div class="season-card">
+            <div class="card-icon">🍄</div>
+            <span class="region-badge">TRENTINO</span>
+            <h3>Porcino</h3>
+            <p>Dopo le prime piogge, i boschi regalano il re dei funghi profumati.</p>
+        </div>
+        <div class="season-card">
+            <div class="card-icon">🍐</div>
+            <span class="region-badge">EMILIA ROMAGNA</span>
+            <h3>Pera Abate</h3>
+            <p>La regina delle pere: forma allungata, polpa fondente e aromatica.</p>
+        </div>
+        <div class="season-card">
+            <div class="card-icon">🌵</div>
+            <span class="region-badge">SICILIA</span>
+            <h3>Fico d'India</h3>
+            <p>Colorati e dolcissimi, crescono spontanei sulle pale al sole del sud.</p>
+        </div>
+        <div class="season-card">
+            <div class="card-icon">🎃</div>
+            <span class="region-badge">LOMBARDIA</span>
+            <h3>Zucca Delica</h3>
+            <p>Iniziano le prime zucche precoci, piccole, verdi fuori e arancioni dentro.</p>
+        </div>
+    </div>
+</div>
+
+<div id="Ottobre" class="month-content" style="display: none;">
+    <h3 style="color: #8C6A48; margin-bottom: 20px;">🍂 Nel cesto di Ottobre</h3>
+    <div style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap;">
+        <div class="season-card">
+            <div class="card-icon">🌰</div>
+            <span class="region-badge">TOSCANA</span>
+            <h3>Marrone del Mugello</h3>
+            <p>La castagna nobile. Grossa, dolce e facile da sbucciare. Perfetta per le caldarroste.</p>
+        </div>
+        <div class="season-card">
+            <div class="card-icon">🎃</div>
+            <span class="region-badge">LOMBARDIA</span>
+            <h3>Zucca Mantovana</h3>
+            <p>Polpa dura e farinosa, dolce come un amaretto. La base dei tortelli.</p>
+        </div>
+        <div class="season-card">
+            <div class="card-icon">🍎</div>
+            <span class="region-badge">EMILIA ROMAGNA</span>
+            <h3>Melagrana</h3>
+            <p>Chicchi rubino ricchi di antiossidanti. Un tocco di acidità nelle insalate autunnali.</p>
+        </div>
+        <div class="season-card">
+            <div class="card-icon">🥜</div>
+            <span class="region-badge">PIEMONTE</span>
+            <h3>Nocciola Gentile</h3>
+            <p>Appena raccolta ed essiccata, pronta per dolci e creme.</p>
+        </div>
+    </div>
+</div>
+
+<div id="Novembre" class="month-content" style="display: none;">
+    <h3 style="color: #8C6A48; margin-bottom: 20px;">🌧️ Nel cesto di Novembre</h3>
+    <div style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap;">
+        <div class="season-card">
+            <div class="card-icon">🫒</div>
+            <span class="region-badge">ITALIA</span>
+            <h3>Olio Nuovo</h3>
+            <p>Appena franto, verde smeraldo e piccante. Da provare sul pane tostato (Bruschetta).</p>
+        </div>
+        <div class="season-card">
+            <div class="card-icon">🥝</div>
+            <span class="region-badge">LAZIO</span>
+            <h3>Kiwi di Latina</h3>
+            <p>L'Agro Pontino produce i kiwi migliori d'Europa, dolci e ricchi di vitamina C.</p>
+        </div>
+        <div class="season-card">
+            <div class="card-icon">🟠</div>
+            <span class="region-badge">EMILIA ROMAGNA</span>
+            <h3>Cachi (Loti)</h3>
+            <p>Polpa gelatinosa e dolcissima. Un dessert naturale cucchiaio dopo cucchiaio.</p>
+        </div>
+        <div class="season-card">
+            <div class="card-icon">🍄</div>
+            <span class="region-badge">PIEMONTE</span>
+            <h3>Tartufo Bianco</h3>
+            <p>Il diamante di Alba. Il profumo più intenso e pregiato dell'autunno.</p>
+        </div>
+    </div>
+</div>
+
+<div id="Dicembre" class="month-content" style="display: none;">
+    <h3 style="color: #8C6A48; margin-bottom: 20px;">🎄 Nel cesto di Dicembre</h3>
+    <div style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap;">
+        <div class="season-card">
+            <div class="card-icon">🥣</div>
+            <span class="region-badge">UMBRIA</span>
+            <h3>Lenticchie</h3>
+            <p>Quelle di Castelluccio di Norcia sono portafortuna per il cenone di Capodanno.</p>
+        </div>
+        <div class="season-card">
+            <div class="card-icon">🍊</div>
+            <span class="region-badge">CALABRIA</span>
+            <h3>Clementine</h3>
+            <p>Senza semi, dolci e facili da sbucciare. Il profumo delle feste.</p>
+        </div>
+        <div class="season-card">
+            <div class="card-icon">🥬</div>
+            <span class="region-badge">VENETO</span>
+            <h3>Radicchio di Treviso</h3>
+            <p>La varietà tardiva, imbiancata e croccante, è al suo massimo splendore col gelo.</p>
+        </div>
+        <div class="season-card">
+            <div class="card-icon">🍋</div>
+            <span class="region-badge">SICILIA</span>
+            <h3>Cedro</h3>
+            <p>Agrume antico dalla buccia spessa e dolce, perfetto per canditi e insalate.</p>
+        </div>
+    </div>
+</div>
+</section>
+
+    <section id="valori" class="values">
+        <div class="container values-container">
+            <div class="values-text">
+                <h2>Cosa NON troverai da noi</h2>
+                <p>La nostra selezione è radicale. Abbiamo detto NO alle logiche della grande distribuzione.</p>
+                <ul class="check-list">
+                    <li><strong>Niente Cibi Ultra-processati:</strong> Solo ingredienti veri.</li>
+                    <li><strong>Niente Viaggi Infiniti:</strong> Se cresce qui, lo compriamo qui.</li>
+                    <li><strong>Niente Stagionalità Forzata:</strong> Rispettiamo i ritmi della natura.</li>
+                </ul>
+            </div>
+            <div class="values-image">
+                <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Prodotti Freschi Bio">
+            </div>
+        </div>
+        
+    </section>
+    
+    <style>
+    /* Stile delle Card */
+    .season-card {
+        border: 1px solid #ddd;
+        border-bottom: 4px solid #2E5936; /* Linea verde sotto */
+        border-radius: 8px;
+        padding: 25px;
+        width: 220px;
+        background: white;
+        position: relative;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        transition: transform 0.3s;
+    }
+    .season-card:hover { transform: translateY(-5px); }
+    
+    .card-icon { font-size: 3rem; margin-bottom: 10px; }
+    
+    /* Etichetta Regione */
+    .region-badge {
+        background-color: #2E5936;
+        color: white;
+        font-size: 0.7rem;
+        padding: 4px 8px;
+        border-radius: 20px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        font-weight: bold;
+        display: inline-block;
+        margin-bottom: 10px;
+    }
+
+    /* Stile Bottoni Mesi */
+    .month-btn {
+        padding: 10px 20px;
+        border: 1px solid #2E5936;
+        background: transparent;
+        color: #2E5936;
+        cursor: pointer;
+        font-weight: bold;
+        border-radius: 25px;
+        transition: all 0.3s;
+    }
+    .month-btn:hover { background-color: #e8f5e9; }
+    
+    /* Bottone attivo (selezionato) */
+    .month-btn.active {
+        background-color: #2E5936;
+        color: white;
+    }
+</style>
+
+    <footer id="contatti">
+        <div class="container">
+            <h2>BIO&CO</h2>
+            <p>Valore al Territorio, Salute alle Persone.</p>
+            <div class="footer-info">
+                <p>📍 Via Garibaldi, 3 - Trento</p>
+                <p>📧 info@bioeco.it</p>
+            </div>
+            <div class="copyright">
+                &copy; 2025 Bio&CO Supermercati.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+    function openMonth(evt, monthName) {
+        var i, content, tablinks;
+
+        // 1. Nascondi tutti i contenuti dei mesi
+        content = document.getElementsByClassName("month-content");
+        for (i = 0; i < content.length; i++) {
+            content[i].style.display = "none";
+        }
+
+        // 2. Togli la classe "active" da tutti i bottoni
+        tablinks = document.getElementsByClassName("month-btn");
+        for (i = 0; i < tablinks.length; i++) {
+            tablinks[i].className = tablinks[i].className.replace(" active", "");
+        }
+
+        // 3. Mostra il mese corrente e aggiungi "active" al bottone cliccato
+        document.getElementById(monthName).style.display = "block";
+        evt.currentTarget.className += " active";
+    }
+</script>
+</body>
+</html>
